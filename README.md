@@ -1,1 +1,1 @@
-Student Management SystemProject Status: InitialThis Project Manages Student RecordsDeveloped By: group 03
+Student Management SystemProject Status: InitialThis Project Manages Student RecordsDeveloped By: group 03Feature 1: Search Students By ID.Feature Status: Completed.
