@@ -1,0 +1,1 @@
+Student Management SystemProject Status: InitialThis Project Manages Student RecordsDeveloped By: group 03
